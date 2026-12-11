@@ -4,8 +4,12 @@
 # or substituted file on PyPI stops the build instead of ending up in the installer.
 # PySide6-Essentials has QtCore, QtGui and QtWidgets, the only Qt modules MaxOnDroid imports.
 # Dependabot proposes updates; check the new hashes before merging.
-pyside6-essentials==6.12.0 \
-    --hash=sha256:c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42
+pyside6-essentials==6.12.1 \
+    --hash=sha256:4974e608791e40f5280a5f6f001151705be0a3f5624c789b953a54ca56939b55 \
+    --hash=sha256:57145211a3d42fef0e03053e2e95558e9f46e719a7144533b04d50820666c66c \
+    --hash=sha256:5a7896a4778b44305181a25770edd324d6177ca89a984ec8d2327285b8e2cbcd \
+    --hash=sha256:a00502f8690532b30eb5a40fc2b9268cb43448c668030812f29b542c09f5cec2 \
+    --hash=sha256:b5b31abbf2d5c64e8b756d81b198744ef62b0a3c47f0e33ca87523fdd369a9ea
 shiboken6==6.12.0 \
     --hash=sha256:a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e
 segno==1.6.6 \
